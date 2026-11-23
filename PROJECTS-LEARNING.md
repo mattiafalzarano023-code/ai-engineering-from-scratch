@@ -18,11 +18,11 @@
 - Started: 2026-11-16
 - Workspace: C:\Users\MattiaFalzarano\AI Stuff\ai-engineering-from-scratch\learning-artifacts\doc-qa-with-citations
 - Mode: Executable (Python 3.14.5 on Windows)
-- Current stage: 1 of 4
+- Current stage: 1 of 4 (paused on 2026-11-23 for a Python ramp, see LEARNING.md)
 
 | Stage | Status | Grader result | Date | Note |
 |---|---|---|---|---|
-| 01-documents | In progress | Not graded yet (fresh workspace, starters raise NotImplementedError) | 2026-11-16 | Workspace initialized and the contract read (document keys `id`, `text`, `sha256`; chunk keys `id` like `a:0`, `source`, `start`, `text`; empty text gives `[]`; `overlap >= size` raises `ValueError`; files sorted by name). The prediction question was asked but not answered because the learner stopped for the day: for `abcdefghij` with size 4 and overlap 1, how many chunks and which `start` values (expected 0, 3, 6, stopping when a chunk reaches the end). Resume by asking it again, then the learner writes `documents.py`. |
+| 01-documents | Paused | Not graded yet (starters still raise NotImplementedError) | 2026-11-16, 2026-11-23 | Update 2026-11-23: the prediction was answered correctly (three chunks starting at 0 `abcd`, 3 `defg`, 6 `ghij`; the last one reaches the end, so the loop stops). The learner then said writing Python from a blank page blocks them, so the stage is paused while they build Python practice (Exercism first, then the planned katas, whose slicing, while/break, raise, pathlib and hashlib pieces add up to this stage). Resume by having the learner write `documents.py`. Earlier note (2026-11-16): | Workspace initialized and the contract read (document keys `id`, `text`, `sha256`; chunk keys `id` like `a:0`, `source`, `start`, `text`; empty text gives `[]`; `overlap >= size` raises `ValueError`; files sorted by name). The prediction question was asked but not answered because the learner stopped for the day: for `abcdefghij` with size 4 and overlap 1, how many chunks and which `start` values (expected 0, 3, 6, stopping when a chunk reaches the end). Resume by asking it again, then the learner writes `documents.py`. |
 | 02-retrieval | Pending | | | |
 | 03-answer | Pending | | | |
 | 04-adapter | Pending | | | |
