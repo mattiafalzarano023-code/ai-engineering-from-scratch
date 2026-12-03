@@ -18,7 +18,10 @@
 - Started: 2026-11-16
 - Workspace: C:\Users\MattiaFalzarano\AI Stuff\ai-engineering-from-scratch\learning-artifacts\doc-qa-with-citations
 - Mode: Executable (Python 3.14.5 on Windows)
-- Current stage: 1 of 4 (paused on 2026-11-23 for a Python ramp, see LEARNING.md)
+- Current stage: 1 of 4 (paused on 2026-11-23 for a Python ramp, see LEARNING.md). Since the program revision of 2026-12-03 it is the second rung of the Python project ladder: resume it after [Dataset Split Auditor], when the Exercism basics come without effort.
+
+<!-- Project modes (2026-12-03): Python projects are written by the learner with the build-project tutor. Go, Rust and TypeScript projects run in "architect mode": the learner writes the spec and acceptance criteria, Claude Code writes the code, the learner reviews the diff and runs the grader. Record the mode in each project's header. -->
+
 
 | Stage | Status | Grader result | Date | Note |
 |---|---|---|---|---|
